@@ -1,0 +1,71 @@
+{
+  "carbon_policy_signal": {
+    "item": "Spain election Nov 29: PP-Vox coalition may weaken EU climate targets and EUA support; COP31 collapse signals weakened global emissions coordination.",
+    "polarity": "bearish-eua",
+    "side": "policy",
+    "source": "Politico EU Energy",
+    "why_it_matters": "Rightward EU political shift and failed COP reduce long-term carbon price floor conviction; tactical EUA selling into year-end rebalancing likely; affects merit-order thermal dispatch economics into 2027."
+  },
+  "freshness_caveat": "Coal data 339 days stale (as_of 2025-12-26); Clean Dark 334 days stale (as_of 2025-12-31). Thermal merit-order and fuel-switch signals unreliable. TTF, DE Power, GB Power, Storage, Renewables current as of 2026-11-27 to 2026-11-30.",
+  "risk_flags": [
+    "EU Storage at 65.06% (18.7 pp below 5-yr seasonal): drawdown pace into Jan\u2013Feb will set H1 2027 rebalancing and TTF curve shape.",
+    "Spain election Nov 29 may trigger rightward climate policy pivot; EUA already at 41st-percentile, vulnerable to soft EU carbon support narrative.",
+    "Von der Leyen energy ceasefire language creates binary tail: peace deal could ease TTF (\u22125\u201310%), escalation breach could spike (+15\u201320%).",
+    "Coal data stale (339 days old); clean_dark stale (334 days old); thermal merit-order signal unreliable for intraday dispatch logic."
+  ],
+  "scenarios": {
+    "base": {
+      "de_power_pct": "\u22121 to +2%",
+      "summary": "Storage drawdown continues; EU political drift rightward; TTF/EUA remain sticky on geopolitical uncertainty.",
+      "ttf_pct": "\u22122 to +3%"
+    },
+    "downside": {
+      "de_power_pct": "+5 to +10%",
+      "summary": "Spain climate-skeptic coalition solidifies; COP31 collapse deepens EUA selling; storage refill pace misses; TTF rallies on supply tightness.",
+      "ttf_pct": "+8 to +15%"
+    },
+    "horizon": "1w",
+    "upside": {
+      "de_power_pct": "\u22123 to \u22125%",
+      "summary": "Russia\u2013Ukraine peace accord signals energy ceasefire; storage concerns ease; TTF mid-curve rally; EUA rallies on optimism.",
+      "ttf_pct": "\u22125 to \u221210%"
+    }
+  },
+  "themes": [
+    "Storage deficit constraining Q1 refill; gas demand risk elevated",
+    "Political fragmentation: Spain rightward, climate commitment waning",
+    "Geopolitical tail on Russia\u2013Ukraine energy ceasefire talks",
+    "Coal at 8th-percentile; thermal dispatch residual to renewables + storage"
+  ],
+  "top_drivers": [
+    "Storage drawdown regime (\u221218.7 pp seasonal deficit) lifting winter gas demand risk and TTF curve tension.",
+    "Political fragmentation: Spain rightward pivot + COP31 collapse eroding EU climate-policy credibility and EUA floor conviction.",
+    "Russia\u2013Ukraine peace ceasefire narrative creating binary geopolitical tail on TTF volatility; upside if peace talks accelerate, downside if sanctions escalate."
+  ],
+  "top_takeaway": "Storage 18.7 pp below seasonal; geopolitical energy ceasefire chatter raises TTF volatility floor, but rightward EU political shift threatens carbon-support regime.",
+  "watchlist": [
+    {
+      "metric": "Spain election + PP-Vox climate policy stance",
+      "why": "Climate-skeptic coalition could soften EU carbon floor; watch EUA response and renewable-investment conviction into Q1."
+    },
+    {
+      "metric": "Russia\u2013Ukraine energy ceasefire talks",
+      "why": "Any official peace negotiation would reduce geopolitical gas-supply risk premium; TTF mid-curve most sensitive to signaling."
+    },
+    {
+      "metric": "EU green bond issuance shortfall (target \u20ac100bn by EOY)",
+      "why": "Delays renewable financing capex cycle; structural headwind to wind/solar build pace into spring 2027, extends DA soft tone."
+    },
+    {
+      "metric": "COP31 collapse & EUA rebalancing",
+      "why": "Weakened global climate coordination may trigger tactical EUA selling into year-end; 41st-percentile rank offers limited downside cushion."
+    }
+  ],
+  "watchlist_dated": [
+    {
+      "day_label": "Fri",
+      "name": "Spain election; PP-Vox coalition talks begin",
+      "why": "Climate policy direction and renewable/carbon support clarity cascades into EU power & EUA pricing."
+    }
+  ]
+}

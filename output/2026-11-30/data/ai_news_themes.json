@@ -1,0 +1,65 @@
+{
+  "geopolitics_summary": "Spain's Nov 29 snap election may shift EU climate policy rightward; Von der Leyen signals energy ceasefire talks with Russia as Ukraine peace lever.",
+  "themes": [
+    {
+      "headline": "Von der Leyen: energy ceasefire would signal Putin seriousness on peace talks",
+      "source": "Politico EU Energy",
+      "tag": "geopolitics",
+      "commodity": "gas",
+      "polarity": "neutral",
+      "why_it_matters": "Any Russia–Ukraine energy ceasefire would directly reduce EU gas supply disruption risk and lower forward TTF curve volatility. Near-term peace signal could ease Q1 2027 storage drawdown concerns.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/von-der-leyen-energy-ceasefire-would-show-putin-is-serious-about-peace-talks/"
+    },
+    {
+      "headline": "Spain's right-wing PP-Vox coalition may weaken climate policy post-Nov 29 election",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "carbon",
+      "polarity": "bearish-power",
+      "why_it_matters": "Climate-skeptic Spanish government could soften EU climate targets and EUA support, creating downward pressure on carbon prices. Affects marginal fuel-switch economics and renewable investment conviction across EU.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/spain-looming-right-wing-pivot-on-climate-is-already-playing-out-in-valencia/"
+    },
+    {
+      "headline": "EPP votes with right-wing majority to relax EU nature laws for industry",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "renewables",
+      "polarity": "neutral",
+      "why_it_matters": "Easing environmental permitting could accelerate wind/solar deployment and reduce investment costs, bullish for renewable supply; however, undermines long-term EU climate credibility and EUA floor. Net effect ambiguous intramonth.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/right-wing-majority-votes-to-speed-up-environmental-permitting-rules-for-industry/"
+    },
+    {
+      "headline": "EU Commission falls drastically short of €100bn green bond issuance target by year-end",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "mixed",
+      "polarity": "bearish-power",
+      "why_it_matters": "Delayed green financing weakens renewable capex cycle and extends payback horizons, reducing near-term wind/solar build pace. Pressures DA spreads in winter via lower renewable supply elasticity into spring 2027.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/eu-falling-drastically-short-of-green-spending-target/"
+    },
+    {
+      "headline": "COP31 climate talks collapse; UK and backlash prompt process reform debate",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "carbon",
+      "polarity": "bearish-power",
+      "why_it_matters": "Failed global climate accord signals weakened international emissions coordination; reduces conviction in long-term carbon price support and may trigger tactical EUA selling into Q4 rebalancing.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/cop-is-a-joke-backlash-grows-after-failed-climate-talks/"
+    }
+  ],
+  "watchlist": [
+    "Spain election Nov 29: watch PP-Vox coalition formation and climate policy signals.",
+    "EU green bond issuance through Dec 31: monitor if shortfall persists; impacts renewable financing.",
+    "Russia–Ukraine peace talks cadence: energy ceasefire language could move TTF mid-curve.",
+    "EU Parliament nature law revisits: track final permitting rules for wind/solar project speed."
+  ],
+  "source": "claude",
+  "model": "claude-haiku-4-5",
+  "n_headlines_in": 16,
+  "error": null
+}
