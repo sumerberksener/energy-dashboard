@@ -1,0 +1,76 @@
+{
+  "carbon_policy_signal": {
+    "item": "Spain PP-Vox coalition (Nov. 29 election) may weaken EU ETS ambition and renewable targets; COP31 collapse signals reduced EU climate policy consensus.",
+    "polarity": "bearish-eua",
+    "side": "policy",
+    "source": "Politico EU Energy",
+    "why_it_matters": "Right-wing EU parliamentary gains and Spanish election outcome risk lower decarbonization commitment; EUA long-term supply and power emissions intensity outlook pressured."
+  },
+  "freshness_caveat": "Coal data stale as 2025-12-26 (341 days old); clean_dark stale as 2025-12-31 (336 days old). Do not trade on historical coal parity or clean dark spread magnitudes; re-source spot and Cal+1 bids before execution.",
+  "risk_flags": [
+    "Storage at 64.49% (18.8 pp below 5-yr seasonal) \u2014 refill pace into spring sets H2 power curve risk; cold shock could trigger demand spike.",
+    "TTF at 78th percentile (83 EUR/MWh); energy ceasefire talks are downside tail but extreme weather scenario (Politico) is upside tail.",
+    "Coal at 8th-percentile (96 USD/t, stale as 2025-12-26); if thermal dispatch rises on cold, coal may not rally given historical lows \u2014 merit order squeeze.",
+    "EUA at 36th percentile (32.76 EUR/tCO2, 1 day old); Spanish election outcome and right-wing EU Parliament moves may weaken ETS supply ambition."
+  ],
+  "scenarios": {
+    "base": {
+      "de_power_pct": "\u22125 to 0%",
+      "summary": "Storage deficit sustains; peace talks stabilize gas; renewables ramp continues. TTF flat to slightly bid.",
+      "ttf_pct": "\u22122 to +1%"
+    },
+    "downside": {
+      "de_power_pct": "\u221215 to \u22128%",
+      "summary": "Ukraine energy ceasefire agreed, Russian gas flows resume normalcy, renewables ramp sustains. TTF backwardation collapses.",
+      "ttf_pct": "\u221210 to \u22125%"
+    },
+    "horizon": "1w",
+    "upside": {
+      "de_power_pct": "+12 to +18%",
+      "summary": "Extreme cold materializes (Politico scenario); energy ceasefire stalls, Russian gas uncertainty rises. Storage pressure acute.",
+      "ttf_pct": "+8 to +15%"
+    }
+  },
+  "themes": [
+    "Storage deficit + extreme cold tail risk",
+    "Energy ceasefire uncertainty vs. Russian gas supply",
+    "EU climate policy fragmentation (right-wing gains, COP31 collapse)",
+    "Renewables ramp pressuring thermal merit order"
+  ],
+  "top_drivers": [
+    "Storage at 64.49% (18.8 pp below seasonal) \u2014 refill pace and cold-shock tail risk frame TTF backwardation and winter gas premium.",
+    "Energy ceasefire talks (Von der Leyen) \u2014 potential LNG/gas supply stabilization is downside tail; offsetting EU climate policy fracture.",
+    "Renewables at 41.84% (+75.47% daily, +273% monthly) \u2014 surge suppressing thermal merit order and pressuring power prices; coal (8th-percentile) unlikely to respond strongly."
+  ],
+  "top_takeaway": "Storage 18.8 pp below seasonal, coal at 8th-percentile; cold-snap tail risk and energy ceasefire talks frame winter gas premium, while EU climate policy fractures post-COP31.",
+  "watchlist": [
+    {
+      "metric": "Spain snap election (Nov. 29) + PP-Vox coalition energy stance",
+      "why": "Right-wing coalition could soften EU ETS ambition and renewable targets; EUA long-term policy downside risk."
+    },
+    {
+      "metric": "Ukraine energy ceasefire negotiations",
+      "why": "Potential cessation of Russian\u2013Ukrainian conflict eases LNG and gas supply; TTF backwardation and winter premium could compress sharply."
+    },
+    {
+      "metric": "EU green bond issuance shortfall (\u20ac100bn gap, 1 month left)",
+      "why": "Delay in renewable capex financing may slow grid decarbonization; upside power pressure if transition projects slip."
+    },
+    {
+      "metric": "Extreme cold scenario planning (Politico wargaming)",
+      "why": "Cold extremes drive gas and power demand spikes; impacts storage adequacy and Cal+1 spreads. Elevated winter tail risk."
+    }
+  ],
+  "watchlist_dated": [
+    {
+      "day_label": "Mon",
+      "name": "Spain election fallout (Nov. 29)",
+      "why": "PP-Vox coalition formation signals EU climate policy trajectory; EUA and renewable outlook."
+    },
+    {
+      "day_label": "Fri",
+      "name": "EU green bond deadline (Dec. 2026)",
+      "why": "Issuance shortfall closure or miss impacts renewable project financing cadence."
+    }
+  ]
+}

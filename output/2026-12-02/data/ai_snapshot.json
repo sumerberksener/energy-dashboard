@@ -1,0 +1,225 @@
+{
+  "aggregate_brief": "Today's standouts: Coal \u2014 8th-percentile of 5-yr range \u2014 historically low; EU Storage \u2014 18.8 pp below the 5-yr seasonal average.",
+  "freshness": {
+    "any_stale": true,
+    "stale_metrics": [
+      {
+        "as_of": "2025-12-26",
+        "days_old": 341,
+        "key": "coal"
+      },
+      {
+        "as_of": "2025-12-31",
+        "days_old": 336,
+        "key": "clean_dark"
+      }
+    ]
+  },
+  "metrics": {
+    "clean_dark": {
+      "as_of": "2025-12-31",
+      "available": true,
+      "daily_change_abs": -0.56,
+      "days_old": 336,
+      "delta_unit": "EUR/MWh",
+      "extension_50d_sigma": -0.42,
+      "headline": "Within typical range",
+      "is_stale": true,
+      "latest": 27.95,
+      "monthly_change_abs": 8.67,
+      "name": "Clean Dark",
+      "percentile_rank_5y": 48.0,
+      "unit": "EUR/MWh",
+      "weekly_change_abs": 11.63
+    },
+    "clean_spark": {
+      "as_of": "2026-12-02",
+      "available": true,
+      "daily_change_abs": -20.15,
+      "days_old": 0,
+      "delta_unit": "EUR/MWh",
+      "extension_50d_sigma": -0.05,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 19.38,
+      "monthly_change_abs": -149.72,
+      "name": "Clean Spark",
+      "percentile_rank_5y": 76.0,
+      "unit": "EUR/MWh",
+      "weekly_change_abs": -48.71
+    },
+    "coal": {
+      "as_of": "2025-12-26",
+      "available": true,
+      "daily_change_pct": -0.57,
+      "days_old": 341,
+      "delta_unit": "pct",
+      "extension_50d_sigma": 0.18,
+      "headline": "8th-percentile of 5-yr range \u2014 historically low",
+      "is_stale": true,
+      "latest": 96.0,
+      "monthly_change_pct": -0.1,
+      "name": "Coal",
+      "percentile_rank_5y": 8.0,
+      "unit": "USD/t",
+      "weekly_change_pct": 0.08
+    },
+    "de_power": {
+      "as_of": "2026-12-02",
+      "available": true,
+      "daily_change_pct": -9.26,
+      "days_old": 0,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -0.26,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 197.43,
+      "monthly_change_pct": -43.83,
+      "name": "DE Power",
+      "percentile_rank_5y": 86.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -21.39
+    },
+    "eua": {
+      "as_of": "2026-12-01",
+      "available": true,
+      "daily_change_pct": -1.0,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -1.69,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 32.76,
+      "monthly_change_pct": -6.41,
+      "name": "EUA Carbon",
+      "percentile_rank_5y": 36.0,
+      "unit": "EUR/tCO2",
+      "weekly_change_pct": -0.19
+    },
+    "gb_power": {
+      "as_of": "2026-12-02",
+      "available": true,
+      "daily_change_pct": -15.57,
+      "days_old": 0,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -0.85,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 185.33,
+      "monthly_change_pct": -23.41,
+      "name": "GB Power",
+      "percentile_rank_5y": 84.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -15.25
+    },
+    "renewable_share": {
+      "as_of": "2026-12-01",
+      "available": true,
+      "daily_change_pct": 75.47,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -0.02,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 41.84,
+      "monthly_change_pct": 273.44,
+      "name": "Renewables",
+      "percentile_rank_5y": 44.0,
+      "unit": "% of load",
+      "weekly_change_pct": 25.41
+    },
+    "storage": {
+      "as_of": "2026-11-30",
+      "available": true,
+      "daily_change_pct": -0.88,
+      "days_old": 2,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -2.39,
+      "headline": "18.8 pp below the 5-yr seasonal average",
+      "is_stale": false,
+      "latest": 64.49,
+      "monthly_change_pct": -10.39,
+      "name": "EU Storage",
+      "percentile_rank_5y": 45.0,
+      "unit": "% full",
+      "weekly_change_pct": -4.06
+    },
+    "ttf": {
+      "as_of": "2026-12-01",
+      "available": true,
+      "daily_change_pct": -3.3,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -0.25,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 83.0,
+      "monthly_change_pct": -20.15,
+      "name": "TTF Gas",
+      "percentile_rank_5y": 78.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": 0.49
+    }
+  },
+  "news": {
+    "geopolitics_summary": "Ukraine energy ceasefire emerging as peace-talk indicator; EU climate policy trajectory uncertain amid right-wing parliamentary gains and COP31 collapse.",
+    "themes": [
+      {
+        "commodity": "gas",
+        "headline": "Europe wargaming extreme cold as climate risk; heating demand volatility",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/article/europe-is-wargaming-unimaginable-climate-disaster-amoc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bullish-power",
+        "source": "Politico EU Energy",
+        "tag": "weather",
+        "why_it_matters": "Cold extremes drive gas and power demand spikes. Scenario planning signals elevated winter tail risk; impacts storage adequacy, Cal+1 spreads, and gas curve positioning."
+      },
+      {
+        "commodity": "gas",
+        "headline": "Von der Leyen signals energy ceasefire key to Ukraine peace progress",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/article/von-der-leyen-energy-ceasefire-would-show-putin-is-serious-about-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bearish-power",
+        "source": "Politico EU Energy",
+        "tag": "geopolitics",
+        "why_it_matters": "Potential cessation of Russian-Ukrainian energy conflict could stabilize LNG and gas flows, easing TTF backwardation and reducing winter premium. Direct EU gas supply curve risk."
+      },
+      {
+        "commodity": "power",
+        "headline": "Right-wing EU Parliament votes to relax environmental permitting for industry",
+        "horizon": "months",
+        "link": "https://www.politico.eu/article/right-wing-majority-votes-to-speed-up-environmental-permitting-rules-for-industry/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bearish-power",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Faster permitting could accelerate renewable and infrastructure buildout, increasing supply-side capacity. Downward pressure on power prices; EUA risk if emissions-linked projects advance."
+      },
+      {
+        "commodity": "carbon",
+        "headline": "Spain snap election Nov. 29; PP-Vox coalition could soften climate stance",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/article/spain-right-turn-what-pp-vox-government-would-mean-for-madrid-brussels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "neutral",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Right-wing coalition in Spain may weaken EU ETS ambition and slow renewable targets. Potential EUA downside if major member signals lower decarbonization commitment post-election."
+      },
+      {
+        "commodity": "renewables",
+        "headline": "EU green bond issuance target at risk; \u20ac100bn gap with one month left",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/article/eu-falling-drastically-short-of-green-spending-target/",
+        "polarity": "neutral",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Shortfall in green financing may delay renewable capex and energy transition projects. Indirect upward pressure on power if investment pullback slows grid decarbonization."
+      }
+    ],
+    "watchlist": [
+      "Spain election Nov. 29; monitor PP-Vox coalition formation and energy policy signals.",
+      "EU green bond issuance deadline (Dec. 2026); impact on renewable project financing.",
+      "Ukraine peace talks and energy ceasefire negotiations; LNG and TTF curve implications.",
+      "COP31 fallout and EU climate ambition recalibration; EUA long-term policy risk."
+    ]
+  }
+}

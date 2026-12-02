@@ -1,0 +1,65 @@
+{
+  "geopolitics_summary": "Ukraine energy ceasefire emerging as peace-talk indicator; EU climate policy trajectory uncertain amid right-wing parliamentary gains and COP31 collapse.",
+  "themes": [
+    {
+      "headline": "Europe wargaming extreme cold as climate risk; heating demand volatility",
+      "source": "Politico EU Energy",
+      "tag": "weather",
+      "commodity": "gas",
+      "polarity": "bullish-power",
+      "why_it_matters": "Cold extremes drive gas and power demand spikes. Scenario planning signals elevated winter tail risk; impacts storage adequacy, Cal+1 spreads, and gas curve positioning.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/europe-is-wargaming-unimaginable-climate-disaster-amoc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Von der Leyen signals energy ceasefire key to Ukraine peace progress",
+      "source": "Politico EU Energy",
+      "tag": "geopolitics",
+      "commodity": "gas",
+      "polarity": "bearish-power",
+      "why_it_matters": "Potential cessation of Russian-Ukrainian energy conflict could stabilize LNG and gas flows, easing TTF backwardation and reducing winter premium. Direct EU gas supply curve risk.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/von-der-leyen-energy-ceasefire-would-show-putin-is-serious-about-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Right-wing EU Parliament votes to relax environmental permitting for industry",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "power",
+      "polarity": "bearish-power",
+      "why_it_matters": "Faster permitting could accelerate renewable and infrastructure buildout, increasing supply-side capacity. Downward pressure on power prices; EUA risk if emissions-linked projects advance.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/right-wing-majority-votes-to-speed-up-environmental-permitting-rules-for-industry/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Spain snap election Nov. 29; PP-Vox coalition could soften climate stance",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "carbon",
+      "polarity": "neutral",
+      "why_it_matters": "Right-wing coalition in Spain may weaken EU ETS ambition and slow renewable targets. Potential EUA downside if major member signals lower decarbonization commitment post-election.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/spain-right-turn-what-pp-vox-government-would-mean-for-madrid-brussels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "EU green bond issuance target at risk; €100bn gap with one month left",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "renewables",
+      "polarity": "neutral",
+      "why_it_matters": "Shortfall in green financing may delay renewable capex and energy transition projects. Indirect upward pressure on power if investment pullback slows grid decarbonization.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/eu-falling-drastically-short-of-green-spending-target/"
+    }
+  ],
+  "watchlist": [
+    "Spain election Nov. 29; monitor PP-Vox coalition formation and energy policy signals.",
+    "EU green bond issuance deadline (Dec. 2026); impact on renewable project financing.",
+    "Ukraine peace talks and energy ceasefire negotiations; LNG and TTF curve implications.",
+    "COP31 fallout and EU climate ambition recalibration; EUA long-term policy risk."
+  ],
+  "source": "claude",
+  "model": "claude-haiku-4-5",
+  "n_headlines_in": 17,
+  "error": null
+}
