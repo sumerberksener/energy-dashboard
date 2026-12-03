@@ -1,0 +1,65 @@
+{
+  "geopolitics_summary": "EU gas storage rules abandoned amid LNG capacity growth; Spain election risks climate policy reversal; Parliament relaxes environmental permitting for industry.",
+  "themes": [
+    {
+      "headline": "EU abandons winter gas storage targets amid LNG capacity surge",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "gas",
+      "polarity": "bearish-power",
+      "why_it_matters": "Removal of mandatory storage floors reduces winter supply security buffer and backstop for TTF spikes. Lower structural demand for storage fills implies softer gas prices and reduced winter premium, pressuring thermal generation margins.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "EU ETS review should protect households, keep industry power affordable",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "carbon",
+      "polarity": "neutral",
+      "why_it_matters": "Signals ongoing Commission focus on EUA price stability and competitiveness concerns. Potential carbon border adjustment or allowance supply tweaks could dampen near-term EUA rally; affects fuel-switching economics and power cost pass-through.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Europe wargames extreme cold climate disaster as AMOC risk emerges",
+      "source": "Politico EU Energy",
+      "tag": "weather",
+      "commodity": "power",
+      "polarity": "bullish-power",
+      "why_it_matters": "Severe cold scenario would spike heating demand and power load (storage discharge, fuel switching to gas generation). Tail risk to winter 2026–27 load forecasts and gas draw; transmission mechanism: extreme peak pricing and TSO interventions.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/europe-is-wargaming-unimaginable-climate-disaster-amoc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Spain snap election Nov. 29: PP-Vox coalition risks climate policy reversal",
+      "source": "Politico EU Energy",
+      "tag": "geopolitics",
+      "commodity": "power",
+      "polarity": "bearish-power",
+      "why_it_matters": "Right-wing coalition could weaken renewable targets and EU ETS compliance discipline in Spain, a major Iberian power producer. Slower renewables deployment reduces supply, but softer climate policy may ease permit timelines for thermal/gas assets.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/spain-looming-right-wing-pivot-on-climate-is-already-playing-out-in-valencia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Parliament relaxes EU environmental permitting rules for industry expansion",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "power",
+      "polarity": "bearish-power",
+      "why_it_matters": "Faster industrial permitting may accelerate data center and electrified manufacturing demand (upside to power load); however, also eases fossil and nuclear project timelines. Net neutral to slightly bearish power curve if coal/gas capex accelerates relative to renewables.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/right-wing-majority-votes-to-speed-up-environmental-permitting-rules-for-industry/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+  ],
+  "watchlist": [
+    "Spain snap election Nov. 29: watch PP-Vox coalition climate/ETS stance for renewable target changes.",
+    "EU ETS review: monitor for allowance supply/CBAM announcements affecting carbon floor and fuel-switch economics.",
+    "Winter 2026–27 cold-risk scenarios: track NOAA/Met Office AMOC/NAO forecasts for extreme heating demand tail risks.",
+    "EU green bond issuance: €100B+ target by Dec 2026 may signal fiscal pressure on clean energy spending commitments."
+  ],
+  "source": "claude",
+  "model": "claude-haiku-4-5",
+  "n_headlines_in": 18,
+  "error": null
+}

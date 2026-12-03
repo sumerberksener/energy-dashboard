@@ -1,0 +1,71 @@
+{
+  "carbon_policy_signal": {
+    "item": "EU ETS review underway; Commission signals focus on allowance supply stability and industry competitiveness; potential CBAM phase-in or free-allocation adjustments flagged.",
+    "polarity": "neutral",
+    "side": "policy",
+    "source": "Politico EU Energy",
+    "why_it_matters": "EUA supply tweaks and carbon-border mechanism expansions directly affect thermal generation fuel-switching economics and power cost pass-through; near-term EUA rally may face dampening if oversupply or free-allocation cuts announced."
+  },
+  "freshness_caveat": "Coal data 342 days old (as of 2025-12-26); Clean Dark data 337 days old (as of 2025-12-31). TTF, DE Power, GB Power, and Clean Spark are current as of 2026-12-03 and 2026-12-02; use forward contract curves and intraday updates to confirm thermal-dispatch thesis.",
+  "risk_flags": [
+    "Storage 18.9 pp below seasonal average; abandonment of EU mandatory fill targets removes winter supply floor and backstop for TTF spikes.",
+    "Spain election Nov 29: PP-Vox coalition could weaken Iberian renewable deployment, net-neutral to bearish power if thermal capex accelerates faster.",
+    "AMOC/extreme cold wargaming signals tail risk to winter 2026\u201327 heating demand and TSO intervention scenarios.",
+    "EUA 32.82 (36th pctile, -7% month): carbon policy review signals potential allowance supply adjustments; fuel-switch economics sensitive to ETS floor moves."
+  ],
+  "scenarios": {
+    "base": {
+      "de_power_pct": "\u22123 to +2%",
+      "summary": "Storage softness continues; winter premium remains deflated; thermal dispatch attractive but steady.",
+      "ttf_pct": "\u22122 to +1%"
+    },
+    "downside": {
+      "de_power_pct": "\u22126 to \u22124%",
+      "summary": "Mild winter weather, renewables recovery, storage fills ahead of seasonal; TTF winter premium collapses.",
+      "ttf_pct": "\u22128 to \u22125%"
+    },
+    "horizon": "1w",
+    "upside": {
+      "de_power_pct": "+8 to +14%",
+      "summary": "AMOC/extreme cold forecast updated; heating demand surge, storage discharge, gas peak pricing spike.",
+      "ttf_pct": "+12 to +18%"
+    }
+  },
+  "themes": [
+    "Gas policy de-risking: EU storage targets scrapped, LNG capacity surge structural tailwind",
+    "Thermal dispatch remains attractive: Clean Spark 59.7 EUR/MWh (96th pctile) vs Coal 8th pctile",
+    "GB-DE power divergence: GB 238.48 (95th pctile) outpacing DE 246.84 (91st) on tighter GB gas",
+    "Winter 2026\u201327 tail risk: AMOC cold scenario could reverse storage/TTF softness"
+  ],
+  "top_drivers": [
+    "Gas storage policy loosening (targets abandoned, LNG capacity surplus) structurally pressures winter TTF premium and thermal dispatch margins.",
+    "Clean Spark at 96th-percentile remains in-the-money despite monthly retreat of \u201370.6 EUR/MWh; coal at 8th-percentile confirms fuel-switch regime intact.",
+    "GB-DE power divergence (95th vs 91st pctile) reflects tighter GB gas and inelastic domestic heating demand; Cold Spark also elevated."
+  ],
+  "top_takeaway": "Clean Spark at 96th-percentile amid gas policy loosening and storage targets abandoned; thermal-to-gas switch regime intact but structural TTF premium under pressure.",
+  "watchlist": [
+    {
+      "metric": "EU storage policy reversal",
+      "why": "Mandatory fill targets scrapped; structural demand for winter storage fills lower \u2014 TTF winter premium compression risk."
+    },
+    {
+      "metric": "Spain snap election (Nov 29) coalition stance",
+      "why": "PP-Vox climate policy stance will signal Iberian renewable deployment trajectory and ETS compliance discipline."
+    },
+    {
+      "metric": "AMOC/NAO forecasts (winter 2026\u201327)",
+      "why": "Extreme cold tail risk would spike heating load, gas draw, and power peak pricing; inverse to current storage-surplus regime."
+    },
+    {
+      "metric": "EUA allowance supply review",
+      "why": "Commission ETS stability language suggests potential CBAM or free-allocation tweaks; affects thermal-to-gas fuel-switch margin."
+    }
+  ],
+  "watchlist_dated": [
+    {
+      "day_label": "Fri",
+      "name": "Spain snap election Nov 29 \u2014 PP-Vox coalition outcome",
+      "why": "Coalition climate/ETS stance signals Iberian renewable targets and thermal capex acceleration risk."
+    }
+  ]
+}

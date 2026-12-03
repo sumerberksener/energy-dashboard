@@ -1,0 +1,225 @@
+{
+  "aggregate_brief": "Today's standouts: Clean Spark \u2014 96th-percentile of 5-yr range \u2014 historically high; GB Power \u2014 95th-percentile of 5-yr range \u2014 historically high; Coal \u2014 8th-percentile of 5-yr range \u2014 historically low.",
+  "freshness": {
+    "any_stale": true,
+    "stale_metrics": [
+      {
+        "as_of": "2025-12-26",
+        "days_old": 342,
+        "key": "coal"
+      },
+      {
+        "as_of": "2025-12-31",
+        "days_old": 337,
+        "key": "clean_dark"
+      }
+    ]
+  },
+  "metrics": {
+    "clean_dark": {
+      "as_of": "2025-12-31",
+      "available": true,
+      "daily_change_abs": -0.56,
+      "days_old": 337,
+      "delta_unit": "EUR/MWh",
+      "extension_50d_sigma": -0.42,
+      "headline": "Within typical range",
+      "is_stale": true,
+      "latest": 27.95,
+      "monthly_change_abs": 8.67,
+      "name": "Clean Dark",
+      "percentile_rank_5y": 48.0,
+      "unit": "EUR/MWh",
+      "weekly_change_abs": 11.63
+    },
+    "clean_spark": {
+      "as_of": "2026-12-03",
+      "available": true,
+      "daily_change_abs": 9.0,
+      "days_old": 0,
+      "delta_unit": "EUR/MWh",
+      "extension_50d_sigma": 0.5,
+      "headline": "96th-percentile of 5-yr range \u2014 historically high",
+      "is_stale": false,
+      "latest": 59.7,
+      "monthly_change_abs": -70.62,
+      "name": "Clean Spark",
+      "percentile_rank_5y": 96.0,
+      "unit": "EUR/MWh",
+      "weekly_change_abs": -26.27
+    },
+    "coal": {
+      "as_of": "2025-12-26",
+      "available": true,
+      "daily_change_pct": -0.57,
+      "days_old": 342,
+      "delta_unit": "pct",
+      "extension_50d_sigma": 0.18,
+      "headline": "8th-percentile of 5-yr range \u2014 historically low",
+      "is_stale": true,
+      "latest": 96.0,
+      "monthly_change_pct": -0.1,
+      "name": "Coal",
+      "percentile_rank_5y": 8.0,
+      "unit": "USD/t",
+      "weekly_change_pct": 0.08
+    },
+    "de_power": {
+      "as_of": "2026-12-03",
+      "available": true,
+      "daily_change_pct": 3.78,
+      "days_old": 0,
+      "delta_unit": "pct",
+      "extension_50d_sigma": 0.45,
+      "headline": "91th-percentile of 5-yr range \u2014 historically high",
+      "is_stale": false,
+      "latest": 246.84,
+      "monthly_change_pct": -22.05,
+      "name": "DE Power",
+      "percentile_rank_5y": 91.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -10.99
+    },
+    "eua": {
+      "as_of": "2026-12-02",
+      "available": true,
+      "daily_change_pct": 0.19,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -1.54,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 32.82,
+      "monthly_change_pct": -7.03,
+      "name": "EUA Carbon",
+      "percentile_rank_5y": 36.0,
+      "unit": "EUR/tCO2",
+      "weekly_change_pct": 0.41
+    },
+    "gb_power": {
+      "as_of": "2026-12-03",
+      "available": true,
+      "daily_change_pct": -5.42,
+      "days_old": 0,
+      "delta_unit": "pct",
+      "extension_50d_sigma": 0.35,
+      "headline": "95th-percentile of 5-yr range \u2014 historically high",
+      "is_stale": false,
+      "latest": 238.48,
+      "monthly_change_pct": 10.89,
+      "name": "GB Power",
+      "percentile_rank_5y": 95.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -5.82
+    },
+    "renewable_share": {
+      "as_of": "2026-12-02",
+      "available": true,
+      "daily_change_pct": 1.55,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": 0.01,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 42.49,
+      "monthly_change_pct": 222.39,
+      "name": "Renewables",
+      "percentile_rank_5y": 46.0,
+      "unit": "% of load",
+      "weekly_change_pct": 49.03
+    },
+    "storage": {
+      "as_of": "2026-12-01",
+      "available": true,
+      "daily_change_pct": -0.85,
+      "days_old": 2,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -2.36,
+      "headline": "18.9 pp below the 5-yr seasonal average",
+      "is_stale": false,
+      "latest": 63.94,
+      "monthly_change_pct": -10.67,
+      "name": "EU Storage",
+      "percentile_rank_5y": 44.0,
+      "unit": "% full",
+      "weekly_change_pct": -4.12
+    },
+    "ttf": {
+      "as_of": "2026-12-02",
+      "available": true,
+      "daily_change_pct": 4.53,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": 0.28,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 87.53,
+      "monthly_change_pct": -7.73,
+      "name": "TTF Gas",
+      "percentile_rank_5y": 81.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -1.74
+    }
+  },
+  "news": {
+    "geopolitics_summary": "EU gas storage rules abandoned amid LNG capacity growth; Spain election risks climate policy reversal; Parliament relaxes environmental permitting for industry.",
+    "themes": [
+      {
+        "commodity": "gas",
+        "headline": "EU abandons winter gas storage targets amid LNG capacity surge",
+        "horizon": "months",
+        "link": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bearish-power",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Removal of mandatory storage floors reduces winter supply security buffer and backstop for TTF spikes. Lower structural demand for storage fills implies softer gas prices and reduced winter premium, pressuring thermal generation margins."
+      },
+      {
+        "commodity": "carbon",
+        "headline": "EU ETS review should protect households, keep industry power affordable",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "neutral",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Signals ongoing Commission focus on EUA price stability and competitiveness concerns. Potential carbon border adjustment or allowance supply tweaks could dampen near-term EUA rally; affects fuel-switching economics and power cost pass-through."
+      },
+      {
+        "commodity": "power",
+        "headline": "Europe wargames extreme cold climate disaster as AMOC risk emerges",
+        "horizon": "months",
+        "link": "https://www.politico.eu/article/europe-is-wargaming-unimaginable-climate-disaster-amoc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bullish-power",
+        "source": "Politico EU Energy",
+        "tag": "weather",
+        "why_it_matters": "Severe cold scenario would spike heating demand and power load (storage discharge, fuel switching to gas generation). Tail risk to winter 2026\u201327 load forecasts and gas draw; transmission mechanism: extreme peak pricing and TSO interventions."
+      },
+      {
+        "commodity": "power",
+        "headline": "Spain snap election Nov. 29: PP-Vox coalition risks climate policy reversal",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/article/spain-looming-right-wing-pivot-on-climate-is-already-playing-out-in-valencia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bearish-power",
+        "source": "Politico EU Energy",
+        "tag": "geopolitics",
+        "why_it_matters": "Right-wing coalition could weaken renewable targets and EU ETS compliance discipline in Spain, a major Iberian power producer. Slower renewables deployment reduces supply, but softer climate policy may ease permit timelines for thermal/gas assets."
+      },
+      {
+        "commodity": "power",
+        "headline": "Parliament relaxes EU environmental permitting rules for industry expansion",
+        "horizon": "months",
+        "link": "https://www.politico.eu/article/right-wing-majority-votes-to-speed-up-environmental-permitting-rules-for-industry/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bearish-power",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Faster industrial permitting may accelerate data center and electrified manufacturing demand (upside to power load); however, also eases fossil and nuclear project timelines. Net neutral to slightly bearish power curve if coal/gas capex accelerates relative to renewables."
+      }
+    ],
+    "watchlist": [
+      "Spain snap election Nov. 29: watch PP-Vox coalition climate/ETS stance for renewable target changes.",
+      "EU ETS review: monitor for allowance supply/CBAM announcements affecting carbon floor and fuel-switch economics.",
+      "Winter 2026\u201327 cold-risk scenarios: track NOAA/Met Office AMOC/NAO forecasts for extreme heating demand tail risks.",
+      "EU green bond issuance: \u20ac100B+ target by Dec 2026 may signal fiscal pressure on clean energy spending commitments."
+    ]
+  }
+}
