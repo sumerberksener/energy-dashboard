@@ -1,0 +1,71 @@
+{
+  "carbon_policy_signal": {
+    "item": "EU ETS review underway with affordability pressure; policy design changes (price collar, free allocation, sectoral exemptions) under discussion.",
+    "polarity": "bearish-eua",
+    "side": "policy",
+    "source": "Politico EU Energy",
+    "why_it_matters": "Political push to moderate EUA impact via collar or rebate mechanisms would cap upside and weigh structural demand; hedging spreads (EUA-power) face redesign risk as thermal dispatch remains elevated."
+  },
+  "freshness_caveat": "Coal (as of 2025-12-26, 343 days old) and Clean Dark (as of 2025-12-31, 338 days old) are stale; current thermal merit order and spread analysis relies on live TTF, DE Power, and Clean Spark only.",
+  "risk_flags": [
+    "Renewables at 9.88% of load (1st-percentile) \u2014 76.75% daily collapse signals wind/solar drought; thermal marginal cost dominates.",
+    "Storage 63.31% (19pp below 5-yr seasonal) \u2014 refill pace into Jan critical; EU storage rule removal removes regulatory safety net.",
+    "Clean Spark 147.93 EUR/MWh (100th-percentile) \u2014 gas-to-power economics at extreme; any cold spike or nuclear outage unwind could trigger spike.",
+    "Spain snap election Nov 29 \u2014 right-wing coalition could slow renewable permitting; indirect upside to Cal+1 power curve."
+  ],
+  "scenarios": {
+    "base": {
+      "de_power_pct": "-20% to -10%",
+      "summary": "Renewables recover modestly; thermal load eases; Clean Spark normalizes toward 50th-pctile.",
+      "ttf_pct": "-3% to +1%"
+    },
+    "downside": {
+      "de_power_pct": "-30% to -15%",
+      "summary": "Renewables recover sharply; mild weather reduces heating; thermal load drops; Clean Spark reverts.",
+      "ttf_pct": "-6% to -2%"
+    },
+    "horizon": "24-72h",
+    "upside": {
+      "de_power_pct": "+15% to +25%",
+      "summary": "Wind/solar remain collapsed; cold front pushes heating demand; thermal dispatch peaks; storage refill slows.",
+      "ttf_pct": "+8% to +12%"
+    }
+  },
+  "themes": [
+    "Extreme thermal dispatch \u2014 Clean Spark record high, renewables collapsed",
+    "Storage deficit priming winter demand risk despite EU permitting relaxation",
+    "ETS affordability pressure amid high power prices; policy design under review",
+    "Spain election outcome threatens renewable policy continuity"
+  ],
+  "top_drivers": [
+    "Renewable collapse (9.88%, 1st-percentile) forces marginal-cost thermal generation; Clean Spark at 100th-percentile reflects gas-to-power fuel switch at extremes.",
+    "Storage 19pp below seasonal despite EU permitting speed-up; regulatory safety-net removal increases winter demand volatility and TTF forward risk.",
+    "ETS affordability review and Spain election (Nov 29) create policy headwind; any coal or nuclear outage could spike DA power further given thermal constraints."
+  ],
+  "top_takeaway": "Renewables at 1st-percentile drive gas into the money; Clean Spark at 100th-percentile as thermal runs hard to meet load with storage 19pp below seasonal.",
+  "watchlist": [
+    {
+      "metric": "Renewable share forecast (wind/solar DA)",
+      "why": "At 1st-percentile; next 48\u201372h forecast critical to thermal dispatch duration and TTF curve direction."
+    },
+    {
+      "metric": "EU Storage weekly flow (Fri publication)",
+      "why": "19pp deficit vs seasonal \u2014 if refill slows below 0.5pp/day, winter heating demand risk rises; supports TTF forward premium."
+    },
+    {
+      "metric": "ETS review \u2014 price-relief mechanism outcomes",
+      "why": "Political pressure to moderate EUA; collar or free-allocation changes would reshape power-generation merit order and EUA-power spread."
+    },
+    {
+      "metric": "Spain election coalition platform (post-Nov 29)",
+      "why": "Right-wing Vox role could dampen renewable capex and permitting; affects EU wind/solar trajectory and long-term power curve."
+    }
+  ],
+  "watchlist_dated": [
+    {
+      "day_label": "Fri",
+      "name": "EU gas storage weekly data",
+      "why": "Refill pace vs seasonal 19pp deficit signals winter tightness and TTF curve support."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "geopolitics_summary": "EU relaxing environmental permitting rules; Spain snap election (Nov 29) risks climate-skeptic pivot; ETS review underway amid affordability concerns.",
+  "themes": [
+    {
+      "headline": "EU abandons mandatory winter gas storage rules; LNG capacity sufficient.",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "gas",
+      "polarity": "bearish-power",
+      "why_it_matters": "Removes regulatory floor on storage inventories. Reduces structural support for winter gas prices and TTF curve; allows tighter balancing and lower precautionary demand. Direct impact on seasonal curve risk.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Europe wargaming extreme cold climate disaster as emerging major risk.",
+      "source": "Politico EU Energy",
+      "tag": "weather",
+      "commodity": "gas",
+      "polarity": "bullish-power",
+      "why_it_matters": "Scenario planning for severe winter cold increases heating demand and gas consumption volatility. Bullish for winter gas and power; underscores why storage policy relaxation is contentious. Affects DA/Cal+1 power and TTF forward curve.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/europe-is-wargaming-unimaginable-climate-disaster-amoc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "EU ETS review should protect affordability; households and industry priority.",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "carbon",
+      "polarity": "neutral",
+      "why_it_matters": "Political pressure to moderate EUA price impact via ETS design changes (e.g., price collar, sectoral exemptions, free allocation). Signals structural demand risk for EUA; hedging spreads (Cal+1 EUA-power) may widen if cap tightened or rebate mechanisms introduced.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Spain snap election Nov 29; right-wing coalition risks climate-skeptic pivot.",
+      "source": "Politico EU Energy",
+      "tag": "geopolitics",
+      "commodity": "power",
+      "polarity": "neutral",
+      "why_it_matters": "Spain is major EU renewables player (wind, solar). Right-wing PP-Vox coalition could slow green investment, permitting, or subsidy schemes. Indirect: affects EU-wide renewable capacity trajectory and power curve construction risk. Monitor election outcome and coalition platform.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/spain-looming-right-wing-pivot-on-climate-is-already-playing-out-in-valencia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Parliament relaxes EU environmental permitting rules; industry-friendly shift.",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "power",
+      "polarity": "bearish-power",
+      "why_it_matters": "Faster permitting for infrastructure (gas, thermal, renewables) lowers regulatory friction. Increases capex velocity on gas generation and new supply; structural bearish pressure on power curve via accelerated build-out. Offsets green transition headwinds in short term.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/right-wing-majority-votes-to-speed-up-environmental-permitting-rules-for-industry/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+  ],
+  "watchlist": [
+    "Spain snap election result (Nov 29); coalition composition critical for renewable policy direction.",
+    "EU ETS review outcomes on price-relief mechanisms (collar, rebates, sectoral carve-outs); EUA volatility risk.",
+    "EU green bond issuance target deadline (end-Dec); signals fiscal capacity for green transition financing.",
+    "Winter 2026–27 weather patterns; cold scenarios would stress LNG import reliance and power demand."
+  ],
+  "source": "claude",
+  "model": "claude-haiku-4-5",
+  "n_headlines_in": 18,
+  "error": null
+}
