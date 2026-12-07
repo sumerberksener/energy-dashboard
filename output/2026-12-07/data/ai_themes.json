@@ -1,0 +1,75 @@
+{
+  "carbon_policy_signal": {
+    "item": "EU considers mandatory carbon storage requirement for fossil fuel sellers as compliance condition; horizon months.",
+    "polarity": "neutral",
+    "side": "policy",
+    "source": "Politico EU Energy",
+    "why_it_matters": "If enacted, raises operator capex/compliance costs, widening EUA shadow cost in power generation merit order and incentivizing fuel switching away from gas toward renewables and nuclear."
+  },
+  "freshness_caveat": "Coal (96 USD/t, as of 26 Dec, 346 days old) and Clean Dark (27.95 EUR/MWh, as of 31 Dec, 341 days old) data are stale; merit-order and spread analysis reflect snapshot basis only. Monitor live EEX and ICE data for intraday validation of thermal compression thesis.",
+  "risk_flags": [
+    "Renewables at 8.96% of load (1st-percentile) \u2014 if sustained >48h, forces coal/gas merit-order inversion despite 8th-percentile coal prices (96 USD/t, stale as of 26 Dec).",
+    "Storage 19.6pp below seasonal average (60.79% full) \u2014 refill pace through winter will gate Q1 2027 power and gas curve risk.",
+    "AMOC disruption scenario surfaces in EU wargames (Politico) \u2014 cold persistence could spike German power 20\u201330% and TTF proportionally; horizon days\u2013weeks.",
+    "Coal and Clean Dark data stale (26\u201331 Dec 2025, >340 days old) \u2014 merit-order dynamics reflect snapshot bias; monitor live EEX for intraday shifts."
+  ],
+  "scenarios": {
+    "base": {
+      "de_power_pct": "-2 to 0%",
+      "summary": "Renewables recover to 15\u201320% of load; thermal compression eases; DE power drifts -2% to 251 EUR/MWh; TTF flat to -1%.",
+      "ttf_pct": "-1 to 0%"
+    },
+    "downside": {
+      "de_power_pct": "-8 to -12%",
+      "summary": "Renewables rebound to 30%+ of load; storage refill accelerates; mild winter removes cold tail; LNG arb softens as US demand eases.",
+      "ttf_pct": "-5 to -8%"
+    },
+    "horizon": "24-72h",
+    "upside": {
+      "de_power_pct": "+18 to +28%",
+      "summary": "Cold front persistence or AMOC disruption scenario triggers 15\u201320% power load spike; renewables stay sub-15%; gas heating call bulges TTF.",
+      "ttf_pct": "+12 to +18%"
+    }
+  },
+  "themes": [
+    "Extreme thermal squeeze: renewables collapse, storage 19.6pp below seasonal, coal/gas cheapest in years",
+    "Policy pivot: EU abandons storage mandates; LNG sufficiency signals lower gas floor",
+    "Cold climate risk: AMOC disruption wargamed; direct upside to DA power and Cal+1",
+    "GB-DE premium widened; Clean Spark at decade highs despite coal floor"
+  ],
+  "top_drivers": [
+    "Renewables at 1st-percentile (8.96% of load, -60.58% week-on-week) forces thermal baseload; Clean Spark at 98th-percentile reflects gas/coal scarcity premium.",
+    "EU storage 19.6pp below seasonal despite mandate scrapping; refill pace now discretionary and risk-gated by forward curve prices.",
+    "AMOC disruption wargaming and cold-climate policy concern elevate tail risk of heating demand shock; horizon days\u2013weeks."
+  ],
+  "top_takeaway": "Renewables at 1st-percentile, Clean Spark at 98th; gas mandates scrapped; thermal deeply in-the-money on extended cold risk and low wind.",
+  "watchlist": [
+    {
+      "metric": "AMOC / extreme cold event probability",
+      "why": "Direct trigger for +20\u201330% DE power and +15\u201320% TTF via heating/load shock; European wargames signal elevated institutional concern."
+    },
+    {
+      "metric": "EU storage refill trajectory",
+      "why": "19.6pp seasonal deficit sets tone for Cal+1 gas and power curve through spring; EU mandate scrapping reduces structural bid."
+    },
+    {
+      "metric": "LNG spot-to-TTF arb and US summer generation",
+      "why": "EIA reports US gas gen at summer records; tight US market will constrain LNG export availability and raise EU floor via shipping arb."
+    },
+    {
+      "metric": "Carbon storage compliance rule (fossil fuel sellers)",
+      "why": "Months-horizon policy; if enacted, raises operator capex/opex and could widen EUA shadow cost, impacting merit order and fuel-switch economics."
+    },
+    {
+      "metric": "GB-DE power spread (211.47 vs 256.45 EUR/MWh)",
+      "why": "GB premium narrowed on -5.69% daily move; storage and renewables divergence between markets will drive interconnector flows and spread volatility."
+    }
+  ],
+  "watchlist_dated": [
+    {
+      "day_label": "TBD",
+      "name": "Industrial Accelerator Act vote (delayed into 2027)",
+      "why": "Supply-chain security for renewable tech; affects long-term fuel-switch capex and ETS/carbon cost pass-through economics"
+    }
+  ]
+}

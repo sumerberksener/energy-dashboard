@@ -1,0 +1,225 @@
+{
+  "aggregate_brief": "Today's standouts: Renewables \u2014 1th-percentile of 5-yr range \u2014 historically low; Clean Spark \u2014 98th-percentile of 5-yr range \u2014 historically high; Coal \u2014 8th-percentile of 5-yr range \u2014 historically low.",
+  "freshness": {
+    "any_stale": true,
+    "stale_metrics": [
+      {
+        "as_of": "2025-12-26",
+        "days_old": 346,
+        "key": "coal"
+      },
+      {
+        "as_of": "2025-12-31",
+        "days_old": 341,
+        "key": "clean_dark"
+      }
+    ]
+  },
+  "metrics": {
+    "clean_dark": {
+      "as_of": "2025-12-31",
+      "available": true,
+      "daily_change_abs": -0.56,
+      "days_old": 341,
+      "delta_unit": "EUR/MWh",
+      "extension_50d_sigma": -0.42,
+      "headline": "Within typical range",
+      "is_stale": true,
+      "latest": 27.95,
+      "monthly_change_abs": 8.67,
+      "name": "Clean Dark",
+      "percentile_rank_5y": 48.0,
+      "unit": "EUR/MWh",
+      "weekly_change_abs": 11.63
+    },
+    "clean_spark": {
+      "as_of": "2026-12-07",
+      "available": true,
+      "daily_change_abs": -2.8,
+      "days_old": 0,
+      "delta_unit": "EUR/MWh",
+      "extension_50d_sigma": 0.43,
+      "headline": "98th-percentile of 5-yr range \u2014 historically high",
+      "is_stale": false,
+      "latest": 84.04,
+      "monthly_change_abs": 139.09,
+      "name": "Clean Spark",
+      "percentile_rank_5y": 98.0,
+      "unit": "EUR/MWh",
+      "weekly_change_abs": 158.18
+    },
+    "coal": {
+      "as_of": "2025-12-26",
+      "available": true,
+      "daily_change_pct": -0.57,
+      "days_old": 346,
+      "delta_unit": "pct",
+      "extension_50d_sigma": 0.18,
+      "headline": "8th-percentile of 5-yr range \u2014 historically low",
+      "is_stale": true,
+      "latest": 96.0,
+      "monthly_change_pct": -0.1,
+      "name": "Coal",
+      "percentile_rank_5y": 8.0,
+      "unit": "USD/t",
+      "weekly_change_pct": 0.08
+    },
+    "de_power": {
+      "as_of": "2026-12-07",
+      "available": true,
+      "daily_change_pct": -1.08,
+      "days_old": 0,
+      "delta_unit": "pct",
+      "extension_50d_sigma": 0.25,
+      "headline": "91th-percentile of 5-yr range \u2014 historically high",
+      "is_stale": false,
+      "latest": 256.45,
+      "monthly_change_pct": 83.58,
+      "name": "DE Power",
+      "percentile_rank_5y": 91.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": 68.63
+    },
+    "eua": {
+      "as_of": "2026-12-04",
+      "available": true,
+      "daily_change_pct": -0.82,
+      "days_old": 3,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -1.64,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 32.63,
+      "monthly_change_pct": -8.19,
+      "name": "EUA Carbon",
+      "percentile_rank_5y": 35.0,
+      "unit": "EUR/tCO2",
+      "weekly_change_pct": -0.45
+    },
+    "gb_power": {
+      "as_of": "2026-12-07",
+      "available": true,
+      "daily_change_pct": -5.69,
+      "days_old": 0,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -0.37,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 211.47,
+      "monthly_change_pct": -8.64,
+      "name": "GB Power",
+      "percentile_rank_5y": 88.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": 14.3
+    },
+    "renewable_share": {
+      "as_of": "2026-12-06",
+      "available": true,
+      "daily_change_pct": 23.91,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -1.25,
+      "headline": "1th-percentile of 5-yr range \u2014 historically low",
+      "is_stale": false,
+      "latest": 8.96,
+      "monthly_change_pct": -86.27,
+      "name": "Renewables",
+      "percentile_rank_5y": 1.0,
+      "unit": "% of load",
+      "weekly_change_pct": -60.58
+    },
+    "storage": {
+      "as_of": "2026-12-06",
+      "available": true,
+      "daily_change_pct": -0.88,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -2.26,
+      "headline": "19.6 pp below the 5-yr seasonal average",
+      "is_stale": false,
+      "latest": 60.79,
+      "monthly_change_pct": -13.65,
+      "name": "EU Storage",
+      "percentile_rank_5y": 38.0,
+      "unit": "% full",
+      "weekly_change_pct": -4.66
+    },
+    "ttf": {
+      "as_of": "2026-12-04",
+      "available": true,
+      "daily_change_pct": -1.53,
+      "days_old": 3,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -0.71,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 80.2,
+      "monthly_change_pct": -8.95,
+      "name": "TTF Gas",
+      "percentile_rank_5y": 77.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -4.91
+    }
+  },
+  "news": {
+    "geopolitics_summary": "EU abandons winter gas storage mandates citing falling demand and LNG capacity; climate/cold risk emerging as major policy concern.",
+    "themes": [
+      {
+        "commodity": "gas",
+        "headline": "EU scraps mandatory winter gas storage rules; LNG capacity deemed sufficient",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bearish-power",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Relaxed storage requirements reduce structural support for winter gas prices (TTF forward curve); signals confidence in LNG import infrastructure and lower demand, bearing on power generation fuel mix."
+      },
+      {
+        "commodity": "carbon",
+        "headline": "EU considers mandatory carbon storage requirement for fossil fuel sellers",
+        "horizon": "months",
+        "link": "https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "neutral",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "If implemented, could increase compliance costs for fossil fuel operators, raising input prices for power generation; may also affect EUA shadow cost and incentivize fuel switching away from gas."
+      },
+      {
+        "commodity": "power",
+        "headline": "Europe wargames extreme cold climate risk; AMOC disruption seen as major threat",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/article/europe-is-wargaming-unimaginable-climate-disaster-amoc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bullish-power",
+        "source": "Politico EU Energy",
+        "tag": "weather",
+        "why_it_matters": "Severe cold scenario would spike heating demand and power load; disrupts wind patterns and renewables output. Direct DA spreads and Cal+1 power price risk if cold persistence materializes."
+      },
+      {
+        "commodity": "gas",
+        "headline": "US natural gas generation hits summer record as cooling demand surges",
+        "horizon": "weeks",
+        "link": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+        "polarity": "neutral",
+        "source": "EIA Today in Energy",
+        "tag": "demand",
+        "why_it_matters": "Indirect: US gas market tightness reduces LNG export availability for EU arbitrage. If US summer demand remains elevated, global LNG spot prices rise, raising floor for TTF via LNG shipping arb."
+      },
+      {
+        "commodity": "power",
+        "headline": "Russian nuclear research facility incident kills 5; Kremlin asserts control",
+        "horizon": "days",
+        "link": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "neutral",
+        "source": "Politico EU Energy",
+        "tag": "geopolitics",
+        "why_it_matters": "Limited immediate operational impact (non-nuclear site), but underscores nuclear sector uncertainty in Russia. Monitors sanctions escalation risk and indirect supply-chain pressure on EU energy resilience."
+      }
+    ],
+    "watchlist": [
+      "EU ETS review and affordability debate; potential policy tightening on carbon costs.",
+      "Industrial Accelerator Act vote (delayed into 2027); supply-chain security for renewable tech.",
+      "Extreme cold event probability and hydropower reservoir recharge risk over winter.",
+      "LNG import terminal capacity expansions in Europe; impacts on gas storage necessity."
+    ]
+  }
+}

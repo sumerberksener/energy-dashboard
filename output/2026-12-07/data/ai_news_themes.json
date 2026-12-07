@@ -1,0 +1,65 @@
+{
+  "geopolitics_summary": "EU abandons winter gas storage mandates citing falling demand and LNG capacity; climate/cold risk emerging as major policy concern.",
+  "themes": [
+    {
+      "headline": "EU scraps mandatory winter gas storage rules; LNG capacity deemed sufficient",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "gas",
+      "polarity": "bearish-power",
+      "why_it_matters": "Relaxed storage requirements reduce structural support for winter gas prices (TTF forward curve); signals confidence in LNG import infrastructure and lower demand, bearing on power generation fuel mix.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "EU considers mandatory carbon storage requirement for fossil fuel sellers",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "carbon",
+      "polarity": "neutral",
+      "why_it_matters": "If implemented, could increase compliance costs for fossil fuel operators, raising input prices for power generation; may also affect EUA shadow cost and incentivize fuel switching away from gas.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Europe wargames extreme cold climate risk; AMOC disruption seen as major threat",
+      "source": "Politico EU Energy",
+      "tag": "weather",
+      "commodity": "power",
+      "polarity": "bullish-power",
+      "why_it_matters": "Severe cold scenario would spike heating demand and power load; disrupts wind patterns and renewables output. Direct DA spreads and Cal+1 power price risk if cold persistence materializes.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/europe-is-wargaming-unimaginable-climate-disaster-amoc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "US natural gas generation hits summer record as cooling demand surges",
+      "source": "EIA Today in Energy",
+      "tag": "demand",
+      "commodity": "gas",
+      "polarity": "neutral",
+      "why_it_matters": "Indirect: US gas market tightness reduces LNG export availability for EU arbitrage. If US summer demand remains elevated, global LNG spot prices rise, raising floor for TTF via LNG shipping arb.",
+      "horizon": "weeks",
+      "link": "https://www.eia.gov/todayinenergy/detail.php?id=68564"
+    },
+    {
+      "headline": "Russian nuclear research facility incident kills 5; Kremlin asserts control",
+      "source": "Politico EU Energy",
+      "tag": "geopolitics",
+      "commodity": "power",
+      "polarity": "neutral",
+      "why_it_matters": "Limited immediate operational impact (non-nuclear site), but underscores nuclear sector uncertainty in Russia. Monitors sanctions escalation risk and indirect supply-chain pressure on EU energy resilience.",
+      "horizon": "days",
+      "link": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+  ],
+  "watchlist": [
+    "EU ETS review and affordability debate; potential policy tightening on carbon costs.",
+    "Industrial Accelerator Act vote (delayed into 2027); supply-chain security for renewable tech.",
+    "Extreme cold event probability and hydropower reservoir recharge risk over winter.",
+    "LNG import terminal capacity expansions in Europe; impacts on gas storage necessity."
+  ],
+  "source": "claude",
+  "model": "claude-haiku-4-5",
+  "n_headlines_in": 14,
+  "error": null
+}
