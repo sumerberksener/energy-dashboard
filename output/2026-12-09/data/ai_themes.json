@@ -1,0 +1,75 @@
+{
+  "carbon_policy_signal": {
+    "item": "EU considers mandatory carbon storage for Big Oil fossil fuel sales as compliance condition; expected impact on producer input costs over months.",
+    "polarity": "bullish-eua",
+    "side": "policy",
+    "source": "Politico EU Energy",
+    "why_it_matters": "New decarbonization compliance costs raise fossil fuel input expenses; supports EUA floor via sectoral fuel-switching incentive and pass-through to power generation margins."
+  },
+  "freshness_caveat": "Coal data 348 days stale (as of 2025-12-26, 8th-percentile snapshot unreliable). Clean Dark 343 days stale (as of 2025-12-31); recent weekly change +11.63 EUR/MWh may not reflect current dispatch. All other metrics current as of 2026-12-09 or 2026-12-08.",
+  "risk_flags": [
+    "Storage 20.1pp below seasonal average (59.39% full, 36th-percentile) \u2014 refill velocity through Q1 will dictate spring/summer power curve and gas scarcity premium.",
+    "Clean Spark 51.67 EUR/MWh (94th-percentile) despite coal at 96 USD/t (8th-percentile) \u2014 implies sustained gas-in-the-money bias, vulnerable to cold shock or LNG supply tightness.",
+    "Renewable share at 33rd-percentile (36.09%) post-136% daily spike \u2014 high volatility on DA merit order and thermal dispatch scheduling.",
+    "Russia nuclear incident (5 fatalities, contained) \u2014 monitor for fleet outages as indirect geopolitical tail risk to EU-Russia energy diplomacy and sanctions regime."
+  ],
+  "scenarios": {
+    "base": {
+      "de_power_pct": "-5% to -8%",
+      "summary": "Storage refill steady, LNG sufficient, thermal in merit order. Clean Spark cools to 45\u201348 EUR/MWh. TTF flat to -3%.",
+      "ttf_pct": "0% to -3%"
+    },
+    "downside": {
+      "de_power_pct": "-12% to -15%",
+      "summary": "Mild weather, sustained LNG inflow, storage refill pace exceeds seasonal norm. Clean Spark collapses below 35 EUR/MWh. TTF -8\u201312%.",
+      "ttf_pct": "-8% to -12%"
+    },
+    "horizon": "1w | 1m",
+    "upside": {
+      "de_power_pct": "+12% to +18%",
+      "summary": "AMOC extreme cold event or LNG export squeeze tightens EU winter gas. Clean Spark rallies above 60 EUR/MWh. TTF +8\u201312%, storage draws accelerate.",
+      "ttf_pct": "+8% to +12%"
+    }
+  },
+  "themes": [
+    "Gas storage rules abandoned; LNG abundance deflates scarcity premium",
+    "Clean Spark extended; Coal at 8th-percentile; fuel-switch regime entrenched",
+    "EU Storage deficit 20.1pp below seasonal; refill pace sets H2 risk",
+    "Renewable volatility (36.09%, +136% daily move) suppressing thermal calls"
+  ],
+  "top_drivers": [
+    "Gas storage rules abandoned by EU \u2014 structural bearish signal on winter scarcity premium and TTF curve flattening.",
+    "Clean Spark at 94th-percentile despite coal floor \u2014 fuel-switch regime locked in; vulnerable to cold shock or LNG supply tightness into Q1 refill.",
+    "Storage 20.1pp below seasonal (59.39% full) \u2014 refill pace will set H2 power and gas curve shape; tail risk from extreme cold wargaming."
+  ],
+  "top_takeaway": "Clean Spark at 94th-percentile amid storage 20pp below seasonal; gas storage rules abandoned signals structural bearish power regime, but renewable spike (136% move) and extreme cold wargaming create tail upside.",
+  "watchlist": [
+    {
+      "metric": "EU Storage refill pace",
+      "why": "59.39% full, 20.1pp below seasonal \u2014 velocity into spring determines gas curve flattening and thermal headroom."
+    },
+    {
+      "metric": "Clean Spark sustainability above 50 EUR/MWh",
+      "why": "94th-percentile signals extreme gas premium; coal at 8th-percentile suggests fuel-switch locked in despite storage risk."
+    },
+    {
+      "metric": "LNG export availability (US domestic tightness)",
+      "why": "EIA reports summer gas generation record; reduced arbitrage flows to TTF if US producers constrained."
+    },
+    {
+      "metric": "AMOC extreme cold scenario probability",
+      "why": "EU wargaming unimaginable climate disaster; tail event would spike heating demand, gas drawdown, and power DA spreads simultaneously."
+    },
+    {
+      "metric": "EUA carbon policy design (pass-through, affordability safeguards)",
+      "why": "EU considering mandatory carbon storage for oil/gas; impacts fossil input costs and power fuel-switching economics over weeks-to-months horizon."
+    }
+  ],
+  "watchlist_dated": [
+    {
+      "day_label": "TBD",
+      "name": "Industrial Accelerator Act vote",
+      "why": "Supply-chain de-risking rules may reshape energy-intensive sector fuel mix over 1\u20132 weeks."
+    }
+  ]
+}
