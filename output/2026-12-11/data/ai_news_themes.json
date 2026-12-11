@@ -1,0 +1,65 @@
+{
+  "geopolitics_summary": "EU budget summit postponed to 2027; ETS review underway with focus on carbon market strengthening and affordability; climate targets reinforced by record warming data.",
+  "themes": [
+    {
+      "headline": "EU abandons winter gas storage rules; LNG capacity deemed sufficient",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "gas",
+      "polarity": "bearish-power",
+      "why_it_matters": "Elimination of mandatory storage targets reduces support for high winter gas prices and storage spreads. Reflects declining structural gas demand and signals confidence in LNG flexibility—bearish for TTF forwards and peak-season gas volatility.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "EU considers mandatory carbon storage for Big Oil to retain fossil fuel sales licenses",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "carbon",
+      "polarity": "bullish-power",
+      "why_it_matters": "New compliance cost on fossil fuel producers raises effective carbon price and operating margins on gas/coal generation. Direct EUA cost driver; incentivizes electrification and renewable capacity, supporting forward power curve.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "EU ETS review aims to strengthen carbon market; debate on affordability and industrial competitiveness",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "carbon",
+      "polarity": "neutral",
+      "why_it_matters": "Ongoing ETS reform affects future carbon price trajectory and power dispatch economics. Balance between climate ambition and cost management will determine whether EUA strengthens or faces stabilization measures, impacting Cal+1 power spreads.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Global temperatures breach 2°C threshold; November hottest on record by wide margin",
+      "source": "Politico EU Energy",
+      "tag": "weather",
+      "commodity": "power",
+      "polarity": "bearish-power",
+      "why_it_matters": "Record warmth suppresses heating demand and boosts renewable (especially wind) availability in winter months. Bearish for peak power and gas; potential structural headwind for 2027 winter curve pricing if warming trend persists into Q1 2027.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/global-warming-breaches-2c-for-first-time-in-monthly-record/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "EU pursues supply-chain diversification; moves to restrict critical minerals and scrap metal exports",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "mixed",
+      "polarity": "neutral",
+      "why_it_matters": "Export restrictions on critical minerals and scrap support domestic renewable and nuclear infrastructure investment, indirectly supporting decarbonization and long-term power supply resilience. Structural shift toward renewables, bullish for baseload displacement over years.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+  ],
+  "watchlist": [
+    "EU budget summit moved to 2027; watch for renewable/decarbonization funding implications.",
+    "ETS review progress on carbon floor price and free allocation rules; Q1 2027 policy announcement risk.",
+    "Winter 2026–27 gas demand and LNG terminal utilization; storage rule abandonment reduces price support.",
+    "Global temperature trend monitoring; sustained warmth pressures heating and power demand into spring 2027."
+  ],
+  "source": "claude",
+  "model": "claude-haiku-4-5",
+  "n_headlines_in": 18,
+  "error": null
+}

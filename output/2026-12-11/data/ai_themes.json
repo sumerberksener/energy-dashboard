@@ -1,0 +1,80 @@
+{
+  "carbon_policy_signal": {
+    "item": "EU mandates carbon storage compliance for Big Oil to retain fossil fuel sales licenses; ETS review debate on affordability and industrial competitiveness ongoing, with policy outcome expected Q1 2027.",
+    "polarity": "bullish-eua",
+    "side": "policy",
+    "source": "Politico EU Energy",
+    "why_it_matters": "New compliance cost on fossil producers raises effective carbon price on gas/coal generation; supports EUA floor but affordability debate creates downside risk if competitiveness concerns prevail in ETS review."
+  },
+  "freshness_caveat": "Coal (350d old, as_of 2025-12-26) and Clean Dark (345d old, as_of 2025-12-31) are stale. Coal is 8th-pctile but dated; most other metrics current as_of 2026-12-09 to 2026-12-11.",
+  "risk_flags": [
+    "Storage 20.2pp below 5-yr seasonal \u2014 refill pace into spring 2027 will set summer power risk and gas volatility asymmetry.",
+    "Clean Spark at 22nd-pctile and negative (\u221233.68 EUR/MWh); gas is structurally out-of-the-money vs renewables; thermal dispatch heavily weather-dependent.",
+    "Coal at 8th-pctile (USD 96/t); limited downside cushion if demand softens further; upside pinned by weak EU industrial outlook.",
+    "EUA at 32nd-pctile; EU carbon-storage compliance rule (Big Oil mandate) adds structural cost support but faces affordability debate in ETS review \u2014 downside risk if competitiveness concerns prevail in Q1 2027 policy vote."
+  ],
+  "scenarios": {
+    "base": {
+      "de_power_pct": "\u22125 to +2%",
+      "summary": "Renewables sustain 50%+ share; storage refill pace steady; coal holds low; thermal compressed.",
+      "ttf_pct": "\u22122 to +1%"
+    },
+    "downside": {
+      "de_power_pct": "\u221210 to \u22125%",
+      "summary": "Sustained warmth, strong renewables, demand softening; storage drawdown accelerates; gas structurally weak into spring.",
+      "ttf_pct": "\u22126 to \u22123%"
+    },
+    "horizon": "1w",
+    "upside": {
+      "de_power_pct": "+12 to +18%",
+      "summary": "Cold front or renewable weakness + LNG terminal outage; storage refill slows; thermal margin widens sharply.",
+      "ttf_pct": "+8 to +15%"
+    }
+  },
+  "themes": [
+    "Deep storage deficit and weak coal support thermal margin compression",
+    "Renewable strength and record global warmth suppress peak power",
+    "EU carbon compliance tightening on fossil producers",
+    "Gas storage rules abandoned; LNG flexibility now primary lever"
+  ],
+  "top_drivers": [
+    "Storage 20pp deficit vs seasonal + abandoned winter mandates \u27f9 LNG-flex model now primary lever; any terminal stress or demand shock will drive sharp TTF repricing.",
+    "Renewables at 71st-pctile + record global warmth suppress thermal dispatch and peak power; Clean Spark at 22nd-pctile (negative) locks gas out of merit order absent cold shock.",
+    "EU carbon-storage compliance mandate on Big Oil raises fossil producer operating cost; structural EUA floor support but affordability debate in ETS review creates Q1 2027 policy downside risk."
+  ],
+  "top_takeaway": "Storage 20pp below seasonal norm, coal at 8th-pctile lows, and renewables at 71st-pctile lift thermal merit-order discipline; EU carbon-storage compliance rules tighten fossil economics.",
+  "watchlist": [
+    {
+      "metric": "EU Storage refill trajectory",
+      "why": "20pp deficit vs seasonal norm; abandonment of mandatory storage rules removes winter price support \u2014 watch injection pace Jan\u2013Mar 2027 to gauge spring power risk."
+    },
+    {
+      "metric": "Global temperature trend & winter demand",
+      "why": "November hottest on record; sustained warmth headwind for heating and peak power into Q1 2027; structural bearish for winter curve if trend persists."
+    },
+    {
+      "metric": "EUA carbon-storage compliance cost cascade",
+      "why": "New Big Oil carbon-storage mandate raises effective EUA floor but affordability debate in ETS review could soften ambition; watch Q1 2027 policy announcement for Cal+1 power curve implications."
+    },
+    {
+      "metric": "LNG terminal utilization & winter gas volatility",
+      "why": "Storage rules abandoned; LNG flexibility now sole structural support for winter supply; any terminal downtime or demand spike could trigger sharp TTF repricing."
+    },
+    {
+      "metric": "Clean Spark margin recovery",
+      "why": "At 22nd-pctile and negative; thermal dispatch margin historically tight; any renewable weakness or demand rebound will trigger sharp margin inversion upside."
+    }
+  ],
+  "watchlist_dated": [
+    {
+      "day_label": "Q1",
+      "name": "EU ETS review policy announcement",
+      "why": "Carbon affordability & free allocation debate resolution affects EUA floor and fossil dispatch cost; calendar+1 power curve pricing sensitivity."
+    },
+    {
+      "day_label": "Q1",
+      "name": "EU budget summit rescheduled outcome",
+      "why": "Renewable & decarbonization funding allocation will shape long-term grid investment and thermal retirement pace; sets multi-year power supply curve risk."
+    }
+  ]
+}
