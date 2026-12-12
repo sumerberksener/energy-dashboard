@@ -1,0 +1,80 @@
+{
+  "carbon_policy_signal": {
+    "item": "EU considers mandatory carbon storage for fossil fuel producers; ETS review underway to strengthen carbon market competitiveness (Q1 2027 milestones).",
+    "polarity": "bullish-eua",
+    "side": "policy",
+    "source": "Politico EU Energy",
+    "why_it_matters": "Mandatory CCS compliance cost on fossil producers raises marginal generation cost; EUA floor support backstops power merit order and scaffolds renewable dispatch premium."
+  },
+  "freshness_caveat": "Coal data 351 days stale (as of 2025-12-26) and clean_dark 346 days stale (as of 2025-12-31); merit-order dispatch assumptions outdated. Use caution on coal parity trades and dark spread positioning.",
+  "risk_flags": [
+    "Renewables at 1st-percentile (8.43%); any mean reversion would crater clean spark from 56 EUR/MWh and deflate power 15\u201325%.",
+    "Storage 20.2pp below 5-yr seasonal average (58.43% full); accelerated drawdown in hard winter would force gas burn and TTF spike.",
+    "Global warming breach of 2\u00b0C monthly record threatens Alpine/Nordic hydro inflows; precipitation deficit amplifies storage depletion and gas demand.",
+    "Coal data is 351 days stale (as of 2025-12-26); merit-order dispatch assumptions outdated if recent fuel costs shifted."
+  ],
+  "scenarios": {
+    "base": {
+      "de_power_pct": "\u00b12-5%",
+      "summary": "Renewables stay depressed 1\u20132 weeks; clean spark holds 50\u201355 EUR/MWh; gas and coal trade in-the-money; storage drawdown continues.",
+      "ttf_pct": "\u00b11-3%"
+    },
+    "downside": {
+      "de_power_pct": "-15-22%",
+      "summary": "Wind/solar rebound to seasonal mean (45\u201350% load); renewables crowd out thermal; clean spark compresses to 25\u201330 EUR/MWh.",
+      "ttf_pct": "-6-10%"
+    },
+    "horizon": "1w",
+    "upside": {
+      "de_power_pct": "+12-18%",
+      "summary": "Cold front or hard freeze extends thermal demand; hydro inflows collapse; storage drawdown accelerates to <50% full by year-end.",
+      "ttf_pct": "+8-12%"
+    }
+  },
+  "themes": [
+    "Renewables collapse lifting thermal merit order",
+    "Clean spark spread at 11-year highs; gas in-the-money vs coal",
+    "Storage deficit 20pp seasonal; winter draw risk elevated",
+    "Carbon policy review and mandatory fossil CCS\u2014marginal cost support"
+  ],
+  "top_drivers": [
+    "Renewables at 1st-percentile (8.43% load) lifting clean spark to 95th-pctile (56.04 EUR/MWh); gas and coal merit order inverted.",
+    "Storage 20.2pp below seasonal average (58.43% full); winter drawdown risk and hard gas demand expected; TTF at 74th-pctile (73.57 EUR/MWh) but upside on supply tightness.",
+    "Record global warming (2\u00b0C monthly breach) threatens Alpine/Nordic hydro inflows; precipitation deficit amplifies thermal baseload premium into Q1 2027."
+  ],
+  "top_takeaway": "Renewables at 1st-percentile (8.43% load) drive record clean spark spread (56.04 EUR/MWh, 95th-pctile); coal historically cheap; storage 20pp below seasonal average sets thermal baseload premium.",
+  "watchlist": [
+    {
+      "metric": "Renewable forecast (wind + solar)",
+      "why": "Currently at 1st-percentile (8.43% load); any rebound to median (45\u201350%) collapses clean spark 20\u201330 EUR/MWh and deflates power curve."
+    },
+    {
+      "metric": "EU gas storage drawdown rate",
+      "why": "Deficit of 20.2pp seasonal; winter demand spike or supply disruption forces refill reversal and TTF bid-offer widening."
+    },
+    {
+      "metric": "Alpine/Nordic precipitation & hydro inflow",
+      "why": "Record heat threatens H2 2026 hydro availability; low-inflow scenario supports gas burn and power baseload premium into Q1 2027."
+    },
+    {
+      "metric": "EUA floor and CBAM/CCS compliance cost",
+      "why": "EU ETS review (Q1 2027) and mandatory fossil carbon storage policy in-flight; EUA currently 31st-pctile (32.09 EUR/t); new cost burden supports floor and power margin."
+    },
+    {
+      "metric": "US LNG export policy under new administration",
+      "why": "US summer power demand at record; domestic prioritization could tighten LNG supply to TTF; arbitrage economics shift TTF upside."
+    }
+  ],
+  "watchlist_dated": [
+    {
+      "day_label": "Q1",
+      "name": "EU ETS design review milestones",
+      "why": "EUA floor, auction cadence, CBAM scope clarification; impacts EUA volatility and Cal+1 power sensitivity."
+    },
+    {
+      "day_label": "Q1",
+      "name": "Big Oil carbon storage compliance timeline",
+      "why": "Mandatory fossil CCS as sales condition raises marginal cost; supports EUA and backstops renewable power margin economics."
+    }
+  ]
+}

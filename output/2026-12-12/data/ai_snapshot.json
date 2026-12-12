@@ -1,0 +1,225 @@
+{
+  "aggregate_brief": "Today's standouts: Renewables \u2014 1th-percentile of 5-yr range \u2014 historically low; Clean Spark \u2014 95th-percentile of 5-yr range \u2014 historically high; Coal \u2014 8th-percentile of 5-yr range \u2014 historically low.",
+  "freshness": {
+    "any_stale": true,
+    "stale_metrics": [
+      {
+        "as_of": "2025-12-26",
+        "days_old": 351,
+        "key": "coal"
+      },
+      {
+        "as_of": "2025-12-31",
+        "days_old": 346,
+        "key": "clean_dark"
+      }
+    ]
+  },
+  "metrics": {
+    "clean_dark": {
+      "as_of": "2025-12-31",
+      "available": true,
+      "daily_change_abs": -0.56,
+      "days_old": 346,
+      "delta_unit": "EUR/MWh",
+      "extension_50d_sigma": -0.42,
+      "headline": "Within typical range",
+      "is_stale": true,
+      "latest": 27.95,
+      "monthly_change_abs": 8.67,
+      "name": "Clean Dark",
+      "percentile_rank_5y": 48.0,
+      "unit": "EUR/MWh",
+      "weekly_change_abs": 11.63
+    },
+    "clean_spark": {
+      "as_of": "2026-12-12",
+      "available": true,
+      "daily_change_abs": 38.35,
+      "days_old": 0,
+      "delta_unit": "EUR/MWh",
+      "extension_50d_sigma": 0.06,
+      "headline": "95th-percentile of 5-yr range \u2014 historically high",
+      "is_stale": false,
+      "latest": 56.04,
+      "monthly_change_abs": 30.45,
+      "name": "Clean Spark",
+      "percentile_rank_5y": 95.0,
+      "unit": "EUR/MWh",
+      "weekly_change_abs": -173.87
+    },
+    "coal": {
+      "as_of": "2025-12-26",
+      "available": true,
+      "daily_change_pct": -0.57,
+      "days_old": 351,
+      "delta_unit": "pct",
+      "extension_50d_sigma": 0.18,
+      "headline": "8th-percentile of 5-yr range \u2014 historically low",
+      "is_stale": true,
+      "latest": 96.0,
+      "monthly_change_pct": -0.1,
+      "name": "Coal",
+      "percentile_rank_5y": 8.0,
+      "unit": "USD/t",
+      "weekly_change_pct": 0.08
+    },
+    "de_power": {
+      "as_of": "2026-12-12",
+      "available": true,
+      "daily_change_pct": 21.71,
+      "days_old": 0,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -0.25,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 215.0,
+      "monthly_change_pct": 0.23,
+      "name": "DE Power",
+      "percentile_rank_5y": 88.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -46.66
+    },
+    "eua": {
+      "as_of": "2026-12-11",
+      "available": true,
+      "daily_change_pct": -0.27,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -1.77,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 32.09,
+      "monthly_change_pct": -9.27,
+      "name": "EUA Carbon",
+      "percentile_rank_5y": 31.0,
+      "unit": "EUR/tCO2",
+      "weekly_change_pct": -1.59
+    },
+    "gb_power": {
+      "as_of": "2026-12-12",
+      "available": true,
+      "daily_change_pct": -1.52,
+      "days_old": 0,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -1.03,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 182.07,
+      "monthly_change_pct": -19.03,
+      "name": "GB Power",
+      "percentile_rank_5y": 80.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -26.46
+    },
+    "renewable_share": {
+      "as_of": "2026-12-11",
+      "available": true,
+      "daily_change_pct": -84.47,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -1.19,
+      "headline": "1th-percentile of 5-yr range \u2014 historically low",
+      "is_stale": false,
+      "latest": 8.43,
+      "monthly_change_pct": -74.3,
+      "name": "Renewables",
+      "percentile_rank_5y": 1.0,
+      "unit": "% of load",
+      "weekly_change_pct": 119.69
+    },
+    "storage": {
+      "as_of": "2026-12-10",
+      "available": true,
+      "daily_change_pct": -0.71,
+      "days_old": 2,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -2.12,
+      "headline": "20.2 pp below the 5-yr seasonal average",
+      "is_stale": false,
+      "latest": 58.43,
+      "monthly_change_pct": -16.06,
+      "name": "EU Storage",
+      "percentile_rank_5y": 34.0,
+      "unit": "% full",
+      "weekly_change_pct": -4.94
+    },
+    "ttf": {
+      "as_of": "2026-12-11",
+      "available": true,
+      "daily_change_pct": -5.84,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -1.78,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 73.57,
+      "monthly_change_pct": -15.09,
+      "name": "TTF Gas",
+      "percentile_rank_5y": 74.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -8.87
+    }
+  },
+  "news": {
+    "geopolitics_summary": "EU budget summit postponed to 2027; ongoing Russia sanctions; climate warming breaches 2\u00b0C monthly record; EU-China trade tensions persist.",
+    "themes": [
+      {
+        "commodity": "carbon",
+        "headline": "EU considers mandatory carbon storage for fossil fuel producers",
+        "horizon": "months",
+        "link": "https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/",
+        "polarity": "bullish-power",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Potential new compliance cost on oil/gas producers raises carbon signal strength. If enforced, increases marginal cost of fossil fuels, supports EUA floor and backstops renewable/power margin."
+      },
+      {
+        "commodity": "power",
+        "headline": "Global warming breaches 2\u00b0C for first time in monthly record",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/article/global-warming-breaches-2c-for-first-time-in-monthly-record/",
+        "polarity": "bearish-power",
+        "source": "Politico EU Energy",
+        "tag": "weather",
+        "why_it_matters": "Record November heat increases cooling demand and hydro risk heading into winter. Lower precipitation/inflows degrade hydro capacity in Alpine and Nordic regions; supports gas burn and power curve upside."
+      },
+      {
+        "commodity": "carbon",
+        "headline": "EU ETS review underway to strengthen carbon market competitiveness",
+        "horizon": "months",
+        "link": "https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/",
+        "polarity": "neutral",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Ongoing ETS design review may affect EUA price floor, CBAM scope, or auction cadence. Predictability supports renewable capex; ambiguity on scope creates near-term EUA volatility and Cal+1 power sensitivity."
+      },
+      {
+        "commodity": "power",
+        "headline": "EU budget summit postponed to 2027; fiscal headroom unclear",
+        "horizon": "months",
+        "link": "https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election/",
+        "polarity": "neutral",
+        "source": "Politico EU Energy",
+        "tag": "macro",
+        "why_it_matters": "Delay to 2027 budget talks weakens near-term visibility on EU green capex and energy infrastructure funding (H2, grid). Indirect: softer demand signal for wind/solar auctions and power capex; Cal+1 bearish if funding tightens."
+      },
+      {
+        "commodity": "gas",
+        "headline": "US summer power demand record; natural gas and renewables meet surge",
+        "horizon": "weeks",
+        "link": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+        "polarity": "neutral",
+        "source": "EIA Today in Energy",
+        "tag": "demand",
+        "why_it_matters": "US record cooling demand confirms global temperature anomaly trend. Signals potential winter demand on EU side; affects LNG export competition (US may prioritize domestic demand). Indirect: lower LNG supply to TTF."
+      }
+    ],
+    "watchlist": [
+      "EU ETS design review milestones and EUA floor/auction changes (Q1 2027)",
+      "Big Oil carbon storage mandate implementation timeline and compliance cost estimates",
+      "Winter hydro inflow forecasts (Alpine, Nordic) amid sustained heat; storage drawdown risk",
+      "US LNG export policy shifts under new administration; TTF arbitrage and import exposure"
+    ]
+  }
+}
