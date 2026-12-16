@@ -1,0 +1,224 @@
+{
+  "aggregate_brief": "Today's standouts: Coal \u2014 8th-percentile of 5-yr range \u2014 historically low; EU Storage \u2014 19.6 pp below the 5-yr seasonal average; GB Power \u2014 extended 2.6\u03c3 below the 50d trend.",
+  "freshness": {
+    "any_stale": true,
+    "stale_metrics": [
+      {
+        "as_of": "2025-12-26",
+        "days_old": 355,
+        "key": "coal"
+      },
+      {
+        "as_of": "2025-12-31",
+        "days_old": 350,
+        "key": "clean_dark"
+      }
+    ]
+  },
+  "metrics": {
+    "clean_dark": {
+      "as_of": "2025-12-31",
+      "available": true,
+      "daily_change_abs": -0.56,
+      "days_old": 350,
+      "delta_unit": "EUR/MWh",
+      "extension_50d_sigma": -0.42,
+      "headline": "Within typical range",
+      "is_stale": true,
+      "latest": 27.95,
+      "monthly_change_abs": 8.67,
+      "name": "Clean Dark",
+      "percentile_rank_5y": 48.0,
+      "unit": "EUR/MWh",
+      "weekly_change_abs": 11.63
+    },
+    "clean_spark": {
+      "as_of": "2026-12-16",
+      "available": true,
+      "daily_change_abs": -17.94,
+      "days_old": 0,
+      "delta_unit": "EUR/MWh",
+      "extension_50d_sigma": -0.87,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": -9.02,
+      "monthly_change_abs": -68.63,
+      "name": "Clean Spark",
+      "percentile_rank_5y": 39.0,
+      "unit": "EUR/MWh",
+      "weekly_change_abs": -56.79
+    },
+    "coal": {
+      "as_of": "2025-12-26",
+      "available": true,
+      "daily_change_pct": -0.57,
+      "days_old": 355,
+      "delta_unit": "pct",
+      "extension_50d_sigma": 0.18,
+      "headline": "8th-percentile of 5-yr range \u2014 historically low",
+      "is_stale": true,
+      "latest": 96.0,
+      "monthly_change_pct": -0.1,
+      "name": "Coal",
+      "percentile_rank_5y": 8.0,
+      "unit": "USD/t",
+      "weekly_change_pct": 0.08
+    },
+    "de_power": {
+      "as_of": "2026-12-16",
+      "available": true,
+      "daily_change_pct": -10.94,
+      "days_old": 0,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -1.24,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 145.96,
+      "monthly_change_pct": -40.74,
+      "name": "DE Power",
+      "percentile_rank_5y": 76.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -27.74
+    },
+    "eua": {
+      "as_of": "2026-12-15",
+      "available": true,
+      "daily_change_pct": 0.99,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -2.0,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 31.57,
+      "monthly_change_pct": -9.54,
+      "name": "EUA Carbon",
+      "percentile_rank_5y": 27.0,
+      "unit": "EUR/tCO2",
+      "weekly_change_pct": -2.11
+    },
+    "gb_power": {
+      "as_of": "2026-12-16",
+      "available": true,
+      "daily_change_pct": -21.12,
+      "days_old": 0,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -2.64,
+      "headline": "extended 2.6\u03c3 below the 50d trend",
+      "is_stale": false,
+      "latest": 128.27,
+      "monthly_change_pct": -46.96,
+      "name": "GB Power",
+      "percentile_rank_5y": 54.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -26.04
+    },
+    "renewable_share": {
+      "as_of": "2026-12-15",
+      "available": true,
+      "daily_change_pct": 70.49,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": 0.86,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 50.6,
+      "monthly_change_pct": 140.79,
+      "name": "Renewables",
+      "percentile_rank_5y": 64.0,
+      "unit": "% of load",
+      "weekly_change_pct": 42.07
+    },
+    "storage": {
+      "as_of": "2026-12-14",
+      "available": true,
+      "daily_change_pct": -0.61,
+      "days_old": 2,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -1.89,
+      "headline": "19.6 pp below the 5-yr seasonal average",
+      "is_stale": false,
+      "latest": 57.07,
+      "monthly_change_pct": -16.56,
+      "name": "EU Storage",
+      "percentile_rank_5y": 32.0,
+      "unit": "% full",
+      "weekly_change_pct": -3.9
+    },
+    "ttf": {
+      "as_of": "2026-12-15",
+      "available": true,
+      "daily_change_pct": 1.83,
+      "days_old": 1,
+      "delta_unit": "pct",
+      "extension_50d_sigma": -1.98,
+      "headline": "Within typical range",
+      "is_stale": false,
+      "latest": 71.68,
+      "monthly_change_pct": -21.19,
+      "name": "TTF Gas",
+      "percentile_rank_5y": 73.0,
+      "unit": "EUR/MWh",
+      "weekly_change_pct": -8.01
+    }
+  },
+  "news": {
+    "geopolitics_summary": "Right-wing EU governments push to weaken ETS; climate warming accelerates; budget summit delayed to 2027.",
+    "themes": [
+      {
+        "commodity": "carbon",
+        "headline": "Meloni blocks EU carbon market deal; anti-green momentum builds",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/article/italy-giorgia-meloni-torpedoes-deal-on-eu-carbon-market-as-rights-anti-green-push-gains-momentum/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bearish-power",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Weakened ETS lowers carbon floor under power costs; reduces incentive for coal-to-gas switching and renewables investment; direct risk to EUA settlement strategy and power curve pricing via cost-of-carbon transmission."
+      },
+      {
+        "commodity": "power",
+        "headline": "Global warming breaches 2\u00b0C threshold; November hottest on record",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/article/global-warming-breaches-2c-for-first-time-in-monthly-record/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bearish-power",
+        "source": "Politico EU Energy",
+        "tag": "weather",
+        "why_it_matters": "Persistent warm anomalies reduce heating demand and boost hydro-thermal availability in winter; downward pressure on DA power spreads and Cal+1 curves via lower load forecast and improved supply mix."
+      },
+      {
+        "commodity": "power",
+        "headline": "EU Parliament waters down combustion engine ban; weaker emissions trajectory",
+        "horizon": "months",
+        "link": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "bearish-power",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Slower transport electrification reduces long-term power demand growth and EV load flexibility; delays industrial decarbonization pathway; indirect downward pressure on medium-term power curve and ETS demand."
+      },
+      {
+        "commodity": "gas",
+        "headline": "EU approves 22nd sanctions package on Russia; energy isolation maintained",
+        "horizon": "months",
+        "link": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "neutral",
+        "source": "Politico EU Energy",
+        "tag": "geopolitics",
+        "why_it_matters": "Reinforces structural exclusion of Russian gas; underpins LNG import dependency and TTF floor via supply-security premium; sustains strategic reserve rebuild and infrastructure investment bias toward non-Russian routes."
+      },
+      {
+        "commodity": "mixed",
+        "headline": "EU budget summit postponed to 2027; fiscal outlook uncertain",
+        "horizon": "weeks",
+        "link": "https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "polarity": "neutral",
+        "source": "Politico EU Energy",
+        "tag": "policy",
+        "why_it_matters": "Delayed EU budget negotiation raises uncertainty over green transition investment, infrastructure funding, and strategic energy resilience spending; indirect impact on long-term power and gas project economics and policy clarity."
+      }
+    ],
+    "watchlist": [
+      "ETS reform negotiations: watch for Meloni coalition outcome and final carbon floor mechanism.",
+      "EU budget talks reconvene in early 2027; implications for green capex and energy security spending.",
+      "Winter demand trajectory: monitor thermal load response to sustained warm anomalies."
+    ]
+  }
+}

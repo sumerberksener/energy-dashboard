@@ -1,0 +1,64 @@
+{
+  "geopolitics_summary": "Right-wing EU governments push to weaken ETS; climate warming accelerates; budget summit delayed to 2027.",
+  "themes": [
+    {
+      "headline": "Meloni blocks EU carbon market deal; anti-green momentum builds",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "carbon",
+      "polarity": "bearish-power",
+      "why_it_matters": "Weakened ETS lowers carbon floor under power costs; reduces incentive for coal-to-gas switching and renewables investment; direct risk to EUA settlement strategy and power curve pricing via cost-of-carbon transmission.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/italy-giorgia-meloni-torpedoes-deal-on-eu-carbon-market-as-rights-anti-green-push-gains-momentum/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "Global warming breaches 2°C threshold; November hottest on record",
+      "source": "Politico EU Energy",
+      "tag": "weather",
+      "commodity": "power",
+      "polarity": "bearish-power",
+      "why_it_matters": "Persistent warm anomalies reduce heating demand and boost hydro-thermal availability in winter; downward pressure on DA power spreads and Cal+1 curves via lower load forecast and improved supply mix.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/global-warming-breaches-2c-for-first-time-in-monthly-record/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "EU Parliament waters down combustion engine ban; weaker emissions trajectory",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "power",
+      "polarity": "bearish-power",
+      "why_it_matters": "Slower transport electrification reduces long-term power demand growth and EV load flexibility; delays industrial decarbonization pathway; indirect downward pressure on medium-term power curve and ETS demand.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "EU approves 22nd sanctions package on Russia; energy isolation maintained",
+      "source": "Politico EU Energy",
+      "tag": "geopolitics",
+      "commodity": "gas",
+      "polarity": "neutral",
+      "why_it_matters": "Reinforces structural exclusion of Russian gas; underpins LNG import dependency and TTF floor via supply-security premium; sustains strategic reserve rebuild and infrastructure investment bias toward non-Russian routes.",
+      "horizon": "months",
+      "link": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "headline": "EU budget summit postponed to 2027; fiscal outlook uncertain",
+      "source": "Politico EU Energy",
+      "tag": "policy",
+      "commodity": "mixed",
+      "polarity": "neutral",
+      "why_it_matters": "Delayed EU budget negotiation raises uncertainty over green transition investment, infrastructure funding, and strategic energy resilience spending; indirect impact on long-term power and gas project economics and policy clarity.",
+      "horizon": "weeks",
+      "link": "https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+  ],
+  "watchlist": [
+    "ETS reform negotiations: watch for Meloni coalition outcome and final carbon floor mechanism.",
+    "EU budget talks reconvene in early 2027; implications for green capex and energy security spending.",
+    "Winter demand trajectory: monitor thermal load response to sustained warm anomalies."
+  ],
+  "source": "claude",
+  "model": "claude-haiku-4-5",
+  "n_headlines_in": 15,
+  "error": null
+}
